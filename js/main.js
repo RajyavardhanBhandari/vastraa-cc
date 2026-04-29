@@ -111,7 +111,7 @@ if (quoteForm) {
       `*Details:* ${message}`
     );
 
-    window.open(`https://wa.me/91XXXXXXXXXX?text=${waText}`, '_blank');
+    window.open(`https://wa.me/919068072003?text=${waText}`, '_blank');
   });
 }
 
