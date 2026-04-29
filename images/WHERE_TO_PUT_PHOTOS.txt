@@ -1,0 +1,30 @@
+VASTRAA IMAGES GUIDE
+====================
+
+Drop your photos into the correct subfolder:
+
+/gallery/
+  - Photos of completed orders (jerseys, t-shirts, uniforms, merchandise)
+  - Name them clearly: corporate-uniform-1.jpg, sports-jersey-1.jpg, etc.
+  - Recommended size: 800x600px, under 200KB each
+
+/products/
+  - Clean product shots (blank garments, fabric swatches)
+  - Name them: round-neck-white.jpg, polo-navy.jpg, hoodie-black.jpg, etc.
+
+/logo/
+  - Your Vastraa logo files here
+  - Save as: logo.png (main), logo-white.png (for dark backgrounds), favicon.ico
+
+HOW TO USE IN HTML
+------------------
+Once you add a photo, reference it in index.html like:
+  <img src="images/gallery/your-photo.jpg" alt="Custom t-shirts Dehradun" />
+
+Replace the gallery-placeholder divs with real <img> tags for best results.
+
+IMAGE TIPS FOR SEO
+------------------
+- Always add descriptive alt text mentioning Dehradun/Uttarakhand
+- Compress images at tinypng.com before uploading (faster load = better SEO)
+- Use .jpg for photos, .png for logos with transparent backgrounds
