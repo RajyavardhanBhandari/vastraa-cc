@@ -105,7 +105,6 @@
   <a href="#printing" onclick="closeMobile()">Printing Methods</a>
   <a href="#why" onclick="closeMobile()">Why Vastraa</a>
   <a href="#gallery" onclick="closeMobile()">Gallery</a>
-  <a href="#serve" onclick="closeMobile()">Who We Serve</a>
   <a href="#contact" onclick="closeMobile()">Contact</a>
   <a href="#contact" class="btn btn-primary" onclick="closeMobile()">Get Free Quote →</a>
 </div>
@@ -203,18 +202,6 @@
     </div>
     <div class="products-grid">
 
-      <div class="product-card featured">
-        <div class="product-icon">👔</div>
-        <div class="product-name">Corporate Uniforms</div>
-        <p class="product-desc">Complete uniform solutions for offices, hotels, restaurants, retail, healthcare and security teams. Bulk orders with your branding on every piece.</p>
-        <div class="product-tags">
-          <span class="tag">Bulk Pricing</span>
-          <span class="tag">Custom Branding</span>
-          <span class="tag">All Sizes</span>
-        </div>
-        <a href="#contact" class="product-link">Request Corporate Quote →</a>
-      </div>
-
       <div class="product-card">
         <div class="product-icon">👕</div>
         <div class="product-name">Round Neck T-Shirts</div>
@@ -297,6 +284,18 @@
           <span class="tag">Bulk Available</span>
         </div>
         <a href="#contact" class="product-link">Get a Quote →</a>
+      </div>
+
+      <div class="product-card featured">
+        <div class="product-icon">👔</div>
+        <div class="product-name">Corporate Uniforms</div>
+        <p class="product-desc">Complete uniform solutions for offices, hotels, restaurants, retail, healthcare and security teams. Bulk orders with your branding on every piece.</p>
+        <div class="product-tags">
+          <span class="tag">Bulk Pricing</span>
+          <span class="tag">Custom Branding</span>
+          <span class="tag">All Sizes</span>
+        </div>
+        <a href="#contact" class="product-link">Request Corporate Quote →</a>
       </div>
 
       <!-- Bulk CTA Card -->
@@ -493,7 +492,7 @@
 <!-- ═══════════════════════════════════════════
      WHO WE SERVE
 ════════════════════════════════════════════ -->
-<section id="serve" aria-labelledby="serve-title">
+<section id="serve" style="display:none" aria-labelledby="serve-title">
   <div class="container">
     <div class="section-header center">
       <span class="section-label">Our Customers</span>
@@ -555,76 +554,107 @@
     </div>
     <div class="gallery-grid" id="gallery-grid">
 
-      <div class="gallery-item" data-cat="corporate">
-        <div class="gallery-placeholder">
-          <span>👔</span>
-          Add Your Photo Here
-        </div>
-        <div class="gallery-overlay">
-          <div class="gallery-cat">Corporate</div>
-          <div class="gallery-item-title">Office Uniform Collection</div>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-cat="sports">
-        <div class="gallery-placeholder alt">
-          <span>⚽</span>
-          Add Your Photo Here
-        </div>
-        <div class="gallery-overlay">
-          <div class="gallery-cat">Sports</div>
-          <div class="gallery-item-title">Football Jersey Set</div>
-        </div>
-      </div>
-
-      <div class="gallery-item" data-cat="college">
-        <div class="gallery-placeholder alt2">
-          <span>🎓</span>
-          Add Your Photo Here
-        </div>
-        <div class="gallery-overlay">
-          <div class="gallery-cat">College</div>
-          <div class="gallery-item-title">College Fest Merchandise</div>
-        </div>
-      </div>
-
+      <!-- 1: D.A.D group photo — Events -->
       <div class="gallery-item" data-cat="events">
-        <div class="gallery-placeholder">
-          <span>🎉</span>
-          Add Your Photo Here
-        </div>
+        <img
+          src="images/gallery/dad-group-photo.jpg"
+          alt="D.A.D Dehradun Against Drugs marathon team wearing custom sublimation t-shirts by Vastraa Clothing, Dehradun"
+          loading="lazy"
+          width="600" height="600"
+        />
         <div class="gallery-overlay">
           <div class="gallery-cat">Events</div>
-          <div class="gallery-item-title">Marathon Event T-shirts</div>
+          <div class="gallery-item-title">D.A.D Marathon – Bulk Event T-shirts</div>
         </div>
       </div>
 
-      <div class="gallery-item" data-cat="merch">
-        <div class="gallery-placeholder alt">
-          <span>🎁</span>
-          Add Your Photo Here
-        </div>
+      <!-- 2: D.A.D t-shirt back DTF — Events -->
+      <div class="gallery-item" data-cat="events">
+        <img
+          src="images/gallery/dad-tshirt-back-dtf.jpg"
+          alt="D.A.D event t-shirt back with DTF printed logos – Doon Youth Foundation & Smart Bazaar, custom printing Dehradun"
+          loading="lazy"
+          width="600" height="600"
+        />
         <div class="gallery-overlay">
-          <div class="gallery-cat">Merchandise</div>
-          <div class="gallery-item-title">Corporate Gift Kit</div>
+          <div class="gallery-cat">Events</div>
+          <div class="gallery-item-title">D.A.D Event T-shirt – DTF Logo Print</div>
         </div>
       </div>
 
-      <div class="gallery-item" data-cat="sports">
-        <div class="gallery-placeholder alt2">
-          <span>🏏</span>
-          Add Your Photo Here
+      <!-- 3: D.A.D Run for Life full sublimation back — Events -->
+      <div class="gallery-item" data-cat="events">
+        <img
+          src="images/gallery/dad-run-for-life-back.jpg"
+          alt="D.A.D Run for Life full sublimation t-shirt back with sponsor logos, Vastraa custom printing Dehradun Uttarakhand"
+          loading="lazy"
+          width="600" height="600"
+        />
+        <div class="gallery-overlay">
+          <div class="gallery-cat">Events</div>
+          <div class="gallery-item-title">Run for Life – Full Sublimation Print</div>
         </div>
+      </div>
+
+      <!-- 4: D.A.D Run for Life close-up front — Events -->
+      <div class="gallery-item" data-cat="events">
+        <img
+          src="images/gallery/dad-run-for-life-front.jpg"
+          alt="D.A.D Run for Life t-shirt close-up, full sublimation print by Vastraa Clothing Dehradun"
+          loading="lazy"
+          width="600" height="600"
+        />
+        <div class="gallery-overlay">
+          <div class="gallery-cat">Events</div>
+          <div class="gallery-item-title">Run for Life – Sublimation Close-up</div>
+        </div>
+      </div>
+
+      <!-- 5: Sankalp Se Siddhi dry-fit sublimation — Sports -->
+      <div class="gallery-item" data-cat="sports">
+        <img
+          src="images/gallery/sankalp-se-siddhi.jpg"
+          alt="Sankalp Se Siddhi 21-Day Fitness Challenge 2026 sublimation dry-fit t-shirt by Vastraa Clothing Dehradun"
+          loading="lazy"
+          width="600" height="600"
+        />
         <div class="gallery-overlay">
           <div class="gallery-cat">Sports</div>
-          <div class="gallery-item-title">Cricket Team Jerseys</div>
+          <div class="gallery-item-title">Sankalp Se Siddhi – Sublimation Dry-fit</div>
+        </div>
+      </div>
+
+      <!-- 6: Spin & Stride DTF chest logo — Sports -->
+      <div class="gallery-item" data-cat="sports">
+        <img
+          src="images/gallery/spin-stride-dtf.jpg"
+          alt="Spin & Stride sports dry-fit t-shirt with DTF chest logo print by Vastraa Clothing Dehradun Uttarakhand"
+          loading="lazy"
+          width="600" height="600"
+        />
+        <div class="gallery-overlay">
+          <div class="gallery-cat">Sports</div>
+          <div class="gallery-item-title">Spin &amp; Stride – DTF Sports Jersey</div>
+        </div>
+      </div>
+
+      <!-- 7: Krishna #03 name+number jersey — Sports -->
+      <div class="gallery-item" data-cat="sports">
+        <img
+          src="images/gallery/krishna-03-jersey.jpg"
+          alt="Custom name and number sports jersey – Krishna 03, printed by Vastraa Clothing Dehradun for teams across Uttarakhand"
+          loading="lazy"
+          width="600" height="600"
+        />
+        <div class="gallery-overlay">
+          <div class="gallery-cat">Sports</div>
+          <div class="gallery-item-title">Custom Name &amp; Number Jersey</div>
         </div>
       </div>
 
     </div>
 
     <div style="text-align:center; margin-top: 40px;">
-      <p style="color: var(--text-light); font-size: 0.88rem; margin-bottom: 16px;">💡 Replace placeholder images with real product photos to maximize impact</p>
       <a href="#contact" class="btn btn-outline">Start Your Order →</a>
     </div>
   </div>
@@ -660,92 +690,92 @@
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Ordered 150 uniforms for our restaurant staff — the embroidery on the logo was immaculate. Exactly what a premium brand needs. Delivery was two days early!"</p>
+        <p class="review-quote">"I recently ordered customised dry t-shirt from Vastra clothing, and the quality was honestly impressive. The DTF printing was sharp, vibrant and long lasting. If you are looking for all types of printing like sublimation, embroidery or customised printing, this is the place to go. Highly recommended!"</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">RK</div>
-          <div><div class="review-name">Rohit K.</div><div class="review-role">Restaurant Owner · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">SM</div>
+          <div><div class="review-name">Saanvi Mehta</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"We needed 200 dry-fit jerseys for our sports tournament in under a week. Vastraa pulled it off without compromising on quality. The sublimation print was vivid and wash-proof."</p>
+        <p class="review-quote">"Recently got some custom prints for my event in Dehradun from Vastraa, the print quality is perfect, and the prices are lower than what other people quote."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#283593)">AS</div>
-          <div><div class="review-name">Aman S.</div><div class="review-role">Sports Event Organiser · Haridwar</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#283593)">AG</div>
+          <div><div class="review-name">Anmol Ghai</div><div class="review-role">🏅 Local Guide · 33 reviews</div></div>
         </div>
       </div>
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Ordered custom hoodies for our fest and the team absolutely loved them. Colors popped, stitching was solid, and the delivery timeline was maintained. 10/10 would order again."</p>
+        <p class="review-quote">"Best custom T-shirt printing company in Dehradun! They handled our bulk corporate order very professionally and delivered perfectly packed items before time."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#E65100,#FF8F00)">PS</div>
-          <div><div class="review-name">Priya S.</div><div class="review-role">Event Head · Dehradun</div></div>
-        </div>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Best DTF printing quality I've seen in Uttarakhand. Ordered 50 tees for my startup team and every single piece came out perfect. The design team helped us refine our artwork too."</p>
-        <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#3949AB)">VT</div>
-          <div><div class="review-name">Vikram T.</div><div class="review-role">Startup Founder · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#E65100,#FF8F00)">LD</div>
+          <div><div class="review-name">Life In Doon</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Got 300 branded t-shirts made for a corporate offsite. The polo quality was excellent — fabric was breathable and the logo came out sharp. Our employees were genuinely impressed."</p>
+        <p class="review-quote">"Perfect place for getting DTF and sublimation t-shirts for corporate events."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#004D40,#00897B)">NM</div>
-          <div><div class="review-name">Neha M.</div><div class="review-role">HR Manager · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1B5E20,#43A047)">SS</div>
+          <div><div class="review-name">Sachin Kumar Sharma</div><div class="review-role">🏅 Local Guide · 14 reviews</div></div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"We ordered custom round neck dry fit T-shirts for our Running Event from Vastraa Clothing, Dehradun. They have amazing print quality and quick delivery! Easily the best custom T-shirt printing service in Dehradun."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background: linear-gradient(135deg,#4A148C,#7B1FA2)">D</div>
+          <div><div class="review-name">DAD</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <!-- duplicate set for seamless loop -->
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Ordered 150 uniforms for our restaurant staff — the embroidery on the logo was immaculate. Exactly what a premium brand needs. Delivery was two days early!"</p>
+        <p class="review-quote">"I recently ordered customised dry t-shirt from Vastra clothing, and the quality was honestly impressive. The DTF printing was sharp, vibrant and long lasting. If you are looking for all types of printing like sublimation, embroidery or customised printing, this is the place to go. Highly recommended!"</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">RK</div>
-          <div><div class="review-name">Rohit K.</div><div class="review-role">Restaurant Owner · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">SM</div>
+          <div><div class="review-name">Saanvi Mehta</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"We needed 200 dry-fit jerseys for our sports tournament in under a week. Vastraa pulled it off without compromising on quality. The sublimation print was vivid and wash-proof."</p>
+        <p class="review-quote">"Recently got some custom prints for my event in Dehradun from Vastraa, the print quality is perfect, and the prices are lower than what other people quote."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#283593)">AS</div>
-          <div><div class="review-name">Aman S.</div><div class="review-role">Sports Event Organiser · Haridwar</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#283593)">AG</div>
+          <div><div class="review-name">Anmol Ghai</div><div class="review-role">🏅 Local Guide · 33 reviews</div></div>
         </div>
       </div>
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Ordered custom hoodies for our fest and the team absolutely loved them. Colors popped, stitching was solid, and the delivery timeline was maintained. 10/10 would order again."</p>
+        <p class="review-quote">"Best custom T-shirt printing company in Dehradun! They handled our bulk corporate order very professionally and delivered perfectly packed items before time."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#E65100,#FF8F00)">PS</div>
-          <div><div class="review-name">Priya S.</div><div class="review-role">Event Head · Dehradun</div></div>
-        </div>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Best DTF printing quality I've seen in Uttarakhand. Ordered 50 tees for my startup team and every single piece came out perfect. The design team helped us refine our artwork too."</p>
-        <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#3949AB)">VT</div>
-          <div><div class="review-name">Vikram T.</div><div class="review-role">Startup Founder · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#E65100,#FF8F00)">LD</div>
+          <div><div class="review-name">Life In Doon</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Got 300 branded t-shirts made for a corporate offsite. The polo quality was excellent — fabric was breathable and the logo came out sharp. Our employees were genuinely impressed."</p>
+        <p class="review-quote">"Perfect place for getting DTF and sublimation t-shirts for corporate events."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#004D40,#00897B)">NM</div>
-          <div><div class="review-name">Neha M.</div><div class="review-role">HR Manager · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1B5E20,#43A047)">SS</div>
+          <div><div class="review-name">Sachin Kumar Sharma</div><div class="review-role">🏅 Local Guide · 14 reviews</div></div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"We ordered custom round neck dry fit T-shirts for our Running Event from Vastraa Clothing, Dehradun. They have amazing print quality and quick delivery! Easily the best custom T-shirt printing service in Dehradun."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background: linear-gradient(135deg,#4A148C,#7B1FA2)">D</div>
+          <div><div class="review-name">DAD</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
@@ -756,94 +786,94 @@
   <div class="review-track-wrap" style="margin-top: 20px;">
     <div class="review-track review-track--right" aria-hidden="true">
 
+      <div class="review-card review-card--dark">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"Perfect place for getting DTF and sublimation t-shirts for corporate events."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1B5E20,#43A047)">SS</div>
+          <div><div class="review-name">Sachin Kumar Sharma</div><div class="review-role">🏅 Local Guide · 14 reviews</div></div>
+        </div>
+      </div>
+
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Vastraa delivered 80 screen-printed tees for our NGO campaign and the quality was far beyond what we expected at this price point. Everyone on the team was thrilled."</p>
+        <p class="review-quote">"We ordered custom round neck dry fit T-shirts for our Running Event from Vastraa Clothing, Dehradun. They have amazing print quality and quick delivery! Easily the best custom T-shirt printing service in Dehradun."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#6A1B9A,#AB47BC)">KR</div>
-          <div><div class="review-name">Kavita R.</div><div class="review-role">NGO Coordinator · Rishikesh</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#4A148C,#7B1FA2)">D</div>
+          <div><div class="review-name">DAD</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Placed an express order for 100 branded tees 3 days before our product launch. They delivered on time with zero compromise on quality. Vastraa is our permanent vendor now."</p>
+        <p class="review-quote">"I recently ordered customised dry t-shirt from Vastra clothing, and the quality was honestly impressive. The DTF printing was sharp, vibrant and long lasting. Highly recommended!"</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">MT</div>
-          <div><div class="review-name">Mihir T.</div><div class="review-role">Marketing Lead · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">SM</div>
+          <div><div class="review-name">Saanvi Mehta</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"We ordered personalised gift t-shirts for a family reunion — 60 pieces with each person's name on it. The DTG print was clean, the packaging was neat, and everyone loved it."</p>
+        <p class="review-quote">"Best custom T-shirt printing company in Dehradun! They handled our bulk corporate order very professionally and delivered perfectly packed items before time."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#B71C1C,#E53935)">SR</div>
-          <div><div class="review-name">Sunita R.</div><div class="review-role">Personal Order · Mussoorie</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#E65100,#FF8F00)">LD</div>
+          <div><div class="review-name">Life In Doon</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Our cricket team's jerseys turned out phenomenal — full sublimation, player names on the back, and the fit was perfect. Ordered 22 pieces and every one was flawless."</p>
+        <p class="review-quote">"Recently got some custom prints for my event in Dehradun from Vastraa, the print quality is perfect, and the prices are lower than what other people quote."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#1565C0)">AJ</div>
-          <div><div class="review-name">Arjun J.</div><div class="review-role">Cricket Team Captain · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#283593)">AG</div>
+          <div><div class="review-name">Anmol Ghai</div><div class="review-role">🏅 Local Guide · 33 reviews</div></div>
+        </div>
+      </div>
+
+      <!-- duplicate set for seamless loop -->
+      <div class="review-card review-card--dark">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"Perfect place for getting DTF and sublimation t-shirts for corporate events."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1B5E20,#43A047)">SS</div>
+          <div><div class="review-name">Sachin Kumar Sharma</div><div class="review-role">🏅 Local Guide · 14 reviews</div></div>
         </div>
       </div>
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Ordered 500 caps and tote bags for a large trade event. Vastraa handled the scale without any issues — consistent quality across all pieces and delivered 2 days before the event."</p>
+        <p class="review-quote">"We ordered custom round neck dry fit T-shirts for our Running Event from Vastraa Clothing, Dehradun. They have amazing print quality and quick delivery! Easily the best custom T-shirt printing service in Dehradun."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1B5E20,#43A047)">DP</div>
-          <div><div class="review-name">Deepak P.</div><div class="review-role">Event Manager · Roorkee</div></div>
-        </div>
-      </div>
-
-      <!-- duplicate for seamless loop -->
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Vastraa delivered 80 screen-printed tees for our NGO campaign and the quality was far beyond what we expected at this price point. Everyone on the team was thrilled."</p>
-        <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#6A1B9A,#AB47BC)">KR</div>
-          <div><div class="review-name">Kavita R.</div><div class="review-role">NGO Coordinator · Rishikesh</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#4A148C,#7B1FA2)">D</div>
+          <div><div class="review-name">DAD</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Placed an express order for 100 branded tees 3 days before our product launch. They delivered on time with zero compromise on quality. Vastraa is our permanent vendor now."</p>
+        <p class="review-quote">"I recently ordered customised dry t-shirt from Vastra clothing, and the quality was honestly impressive. The DTF printing was sharp, vibrant and long lasting. Highly recommended!"</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">MT</div>
-          <div><div class="review-name">Mihir T.</div><div class="review-role">Marketing Lead · Dehradun</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#1A237E,#FF8F00)">SM</div>
+          <div><div class="review-name">Saanvi Mehta</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"We ordered personalised gift t-shirts for a family reunion — 60 pieces with each person's name on it. The DTG print was clean, the packaging was neat, and everyone loved it."</p>
+        <p class="review-quote">"Best custom T-shirt printing company in Dehradun! They handled our bulk corporate order very professionally and delivered perfectly packed items before time."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#B71C1C,#E53935)">SR</div>
-          <div><div class="review-name">Sunita R.</div><div class="review-role">Personal Order · Mussoorie</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#E65100,#FF8F00)">LD</div>
+          <div><div class="review-name">Life In Doon</div><div class="review-role">⭐ Google Review · Dehradun</div></div>
         </div>
       </div>
 
       <div class="review-card review-card--dark">
         <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Our cricket team's jerseys turned out phenomenal — full sublimation, player names on the back, and the fit was perfect. Ordered 22 pieces and every one was flawless."</p>
+        <p class="review-quote">"Recently got some custom prints for my event in Dehradun from Vastraa, the print quality is perfect, and the prices are lower than what other people quote."</p>
         <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#1565C0)">AJ</div>
-          <div><div class="review-name">Arjun J.</div><div class="review-role">Cricket Team Captain · Dehradun</div></div>
-        </div>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-quote">"Ordered 500 caps and tote bags for a large trade event. Vastraa handled the scale without any issues — consistent quality across all pieces and delivered 2 days before the event."</p>
-        <div class="review-author">
-          <div class="review-avatar" style="background: linear-gradient(135deg,#1B5E20,#43A047)">DP</div>
-          <div><div class="review-name">Deepak P.</div><div class="review-role">Event Manager · Roorkee</div></div>
+          <div class="review-avatar" style="background: linear-gradient(135deg,#0D1657,#283593)">AG</div>
+          <div><div class="review-name">Anmol Ghai</div><div class="review-role">🏅 Local Guide · 33 reviews</div></div>
         </div>
       </div>
 
